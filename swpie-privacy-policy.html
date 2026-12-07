@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swpie 隱私政策 / Privacy Policy</title>
+<style>
+  :root{
+    --ink:#11212e;
+    --ink-soft:#4a5c6b;
+    --line:#e2e8ee;
+    --bg:#f6f8fa;
+    --card:#ffffff;
+    --brand:#12344f;
+    --accent:#1d7a63;
+    --accent-soft:#e6f3ef;
+    --warn:#fff4d6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  header{
+    position:sticky;top:0;z-index:10;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(180%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{
+    max-width:820px;margin:0 auto;padding:12px 20px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:var(--brand);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:15px;letter-spacing:.5px;
+  }
+  .bar-title{font-weight:700;font-size:15px}
+  .bar-sub{font-weight:400;font-size:12px;color:var(--ink-soft)}
+  .lang{margin-left:auto;display:flex;gap:4px;background:#eef2f6;padding:3px;border-radius:999px}
+  .lang button{
+    border:0;background:transparent;color:var(--ink-soft);
+    font:inherit;font-size:13px;padding:5px 14px;border-radius:999px;cursor:pointer;
+  }
+  .lang button.active{background:#fff;color:var(--brand);font-weight:700;box-shadow:0 1px 3px rgba(17,33,46,.12)}
+  main{max-width:820px;margin:0 auto;padding:34px 20px 72px}
+  .hero{margin-bottom:26px}
+  .eyebrow{
+    display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);background:var(--accent-soft);
+    padding:4px 10px;border-radius:6px;margin-bottom:14px;
+  }
+  h1{font-size:30px;line-height:1.3;margin:0 0 10px;letter-spacing:-.01em}
+  .meta{color:var(--ink-soft);font-size:14px}
+  .meta span{display:inline-block;margin-right:16px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px 22px;margin:18px 0;
+  }
+  .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0 6px}
+  .summary div{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+  }
+  .summary b{display:block;font-size:14px;color:var(--accent);margin-bottom:2px}
+  .summary span{font-size:13px;color:var(--ink-soft);line-height:1.6}
+  h2{font-size:18px;margin:34px 0 8px;padding-top:12px;letter-spacing:-.01em}
+  h3{font-size:15px;margin:18px 0 4px}
+  p{margin:8px 0}
+  ul{margin:8px 0;padding-left:20px}
+  li{margin:5px 0}
+  .perm{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+  .perm:first-of-type{border-top:0;padding-top:0;margin-top:0}
+  .perm-name{font-weight:700;font-size:15px}
+  .perm-key{font-size:12px;color:var(--ink-soft);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--ink-soft);font-weight:600;font-size:13px;white-space:nowrap}
+  td span{display:inline}
+  .todo{
+    background:var(--warn);border:1px dashed #d9b45a;border-radius:8px;
+    padding:2px 8px;font-weight:700;color:#7a5a10;
+  }
+  .note{font-size:13px;color:var(--ink-soft)}
+  footer{
+    max-width:820px;margin:0 auto;padding:0 20px 50px;
+    color:var(--ink-soft);font-size:13px;
+  }
+  a{color:var(--accent)}
+  .hidden{display:none}
+  @media (max-width:640px){
+    .summary{grid-template-columns:1fr}
+    h1{font-size:24px}
+    main{padding-top:24px}
+  }
+  @media print{
+    body{background:#fff}
+    header,.lang{display:none}
+    .card{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="mark">Sw</div>
+    <div>
+      <div class="bar-title">Swpie</div>
+      <div class="bar-sub" id="barSub">自動滑動手勢助手</div>
+    </div>
+    <div class="lang">
+      <button id="btnZh" class="active" type="button">中文</button>
+      <button id="btnEn" type="button">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== 中文版 ===== -->
+<div id="zh">
+  <div class="hero">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Swpie 隱私政策</h1>
+    <div class="meta">
+      <span>應用程式：Swpie（自動滑動手勢助手）</span>
+      <span>套件名稱：com.swpie.autoswipe</span>
+    </div>
+    <div class="meta" style="margin-top:4px">
+      <span>生效日期：2026 年 12 月 6 日</span>
+      <span>最後更新：2026 年 12 月 6 日</span>
+    </div>
+  </div>
+
+  <div class="summary">
+    <div><b>不收集</b><span>不收集姓名、帳號、位置、通訊錄等任何個人資料。</span></div>
+    <div><b>不上傳</b><span>螢幕文字只在本機判斷，不會傳到伺服器或第三方。</span></div>
+    <div><b>存本機</b><span>所有設定都存在你的裝置裡，解除安裝即全部刪除。</span></div>
+  </div>
+
+  <h2>1. 這份政策說明什麼</h2>
+  <p>Swpie 是一款在 Android 裝置上幫你「自動重複滑動」的工具型應用程式。它會在你指定的應用程式中，於符合你設定的條件時代替你執行滑動手勢。本政策說明 Swpie 會接觸哪些資料、為什麼需要某些系統權限，以及你可以如何控制。</p>
+
+  <h2>2. 我們不收集個人資料</h2>
+  <p>Swpie 沒有帳號系統，也不需要註冊。我們<strong>不收集、不儲存、不傳送、不販售</strong>下列資料：</p>
+  <ul>
+    <li>姓名、電子郵件、電話號碼或任何帳號識別碼</li>
+    <li>位置資訊、裝置識別碼（IMEI、Android ID、廣告 ID）</li>
+    <li>通訊錄、通話紀錄、簡訊、相簿、麥克風或相機內容</li>
+    <li>你在其他應用程式中的輸入內容、密碼或訊息</li>
+    <li>使用行為分析、當機報告或廣告投放資料</li>
+  </ul>
+  <p>Swpie 未整合任何廣告 SDK、行為分析 SDK 或第三方追蹤工具。</p>
+
+  <h2>3. 系統權限的用途</h2>
+  <p>為了完成「自動滑動」這個唯一功能，Swpie 需要下列權限。每一項都只在你主動開啟後才會運作，且可隨時在系統設定中關閉。</p>
+
+  <div class="perm">
+    <div class="perm-name">無障礙服務 <span class="perm-key">BIND_ACCESSIBILITY_SERVICE</span></div>
+    <p>用途有兩個：</p>
+    <ul>
+      <li><strong>執行動作</strong>：代替你送出滑動手勢（你錄製或選擇的手勢軌跡）。</li>
+      <li><strong>本機判斷條件</strong>：讀取目前畫面上「可見的文字」與前景應用程式名稱，用來確認是否為你指定的 App、以及是否符合你設定的分頁名稱或目標文字。</li>
+    </ul>
+    <p>這些文字<strong>只在你的裝置記憶體中即時比對，不會被記錄、截圖、上傳或分享</strong>。Swpie 不讀取密碼欄位，也不會保存你螢幕上的任何內容。判定完成後即丟棄。</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">顯示在其他應用程式上層（懸浮窗） <span class="perm-key">SYSTEM_ALERT_WINDOW</span></div>
+    <p>用來顯示可拖動的懸浮球、手勢錄製介面，以及「隱藏懸浮球」後的隱形控制視窗。懸浮球只顯示狀態顏色，不讀取也不覆蓋其他應用程式的內容。</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">通知 <span class="perm-key">POST_NOTIFICATIONS</span></div>
+    <p>顯示前景服務的常駐通知，讓你隨時看到「執行中／已暫停」狀態，並可從通知列快速切換或錄製手勢。</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">網路 <span class="perm-key">INTERNET</span></div>
+    <p>僅供 Google Play 帳單（訂閱與購買）查詢使用。Swpie 本身不會把任何使用者資料傳送到網路上。</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">應用程式內購買 <span class="perm-key">com.android.vending.BILLING</span></div>
+    <p>用於 Pro 版訂閱與一次性購買的驗證。</p>
+  </div>
+
+  <h2>4. 你的設定存在哪裡</h2>
+  <p>你建立的所有內容——手勢軌跡、指定分頁關鍵字、目標文字、應用程式清單、我的最愛預設、懸浮球顏色與大小——都儲存在<strong>你裝置上的應用程式私有空間</strong>（Android SharedPreferences）。這些資料不會離開你的裝置；解除安裝 Swpie 或清除應用程式資料，就會全部刪除，我們無法也無法協助取回。</p>
+
+  <h2>5. 第三方服務</h2>
+  <p>唯一涉及的第三方是 <strong>Google Play 帳單服務</strong>。當你購買或訂閱時，交易由 Google 處理，我們不會接觸你的信用卡號或付款資料，只會收到「是否為 Pro 使用者」的驗證結果。Google 對該筆交易的資料處理，適用 <a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a>。</p>
+  <p>除上述情形外，Swpie 不會與任何第三方分享資料。</p>
+
+  <h2>6. 兒童</h2>
+  <p>Swpie 不是針對 13 歲以下兒童設計的服務，我們也不會刻意收集兒童的任何資料（實際上不收集任何人的資料）。</p>
+
+  <h2>7. 你的控制權</h2>
+  <ul>
+    <li>隨時在 Android 設定中關閉 Swpie 的無障礙服務或懸浮窗權限，功能即停止，不會影響其他應用程式。</li>
+    <li>在應用程式內刪除手勢、關鍵字或預設設定。</li>
+    <li>解除安裝即可刪除本機所有資料。</li>
+    <li>訂閱可隨時在 Google Play「訂閱」頁面取消。</li>
+  </ul>
+
+  <h2>8. 政策變更</h2>
+  <p>若功能或法規要求變動，我們可能更新本政策，並修改頁首的「最後更新」日期。涉及資料處理方式的重大變更，會在應用程式更新說明中提示。</p>
+
+  <h2>9. 聯絡我們</h2>
+  <p>對本政策或資料處理有任何疑問，請來信：<span class="todo">請填入你的聯絡 Email</span></p>
+
+  <h2>附錄：給 Google Play 資料安全表單的對照</h2>
+  <table>
+    <tr><th>表單問題</th><td><span>建議答案</span></td></tr>
+    <tr><th>是否收集或分享任何使用者資料</th><td><span>否（不收集、不分享）</span></td></tr>
+    <tr><th>資料是否加密傳輸</th><td><span>不適用（未傳輸任何使用者資料）</span></td></tr>
+    <tr><th>是否提供資料刪除請求</th><td><span>不適用（資料不離開裝置，解除安裝即刪除）</span></td></tr>
+    <tr><th>是否含廣告</th><td><span>否</span></td></tr>
+    <tr><th>是否含應用程式內購買</th><td><span>是（訂閱／一次性解鎖 Pro）</span></td></tr>
+    <tr><th>目標對象</th><td><span>13 歲以上一般使用者</span></td></tr>
+  </table>
+</div>
+
+<!-- ===== English ===== -->
+<div id="en" class="hidden">
+  <div class="hero">
+    <span class="eyebrow">Privacy Policy</span>
+    <h1>Swpie Privacy Policy</h1>
+    <div class="meta">
+      <span>App: Swpie (auto-swipe gesture assistant)</span>
+      <span>Package: com.swpie.autoswipe</span>
+    </div>
+    <div class="meta" style="margin-top:4px">
+      <span>Effective: December 6, 2026</span>
+      <span>Last updated: December 6, 2026</span>
+    </div>
+  </div>
+
+  <div class="summary">
+    <div><b>No collection</b><span>We do not collect names, accounts, location or contacts.</span></div>
+    <div><b>No upload</b><span>On-screen text is checked on your device only.</span></div>
+    <div><b>Local only</b><span>Every setting stays on device and is removed on uninstall.</span></div>
+  </div>
+
+  <h2>1. Scope</h2>
+  <p>Swpie is a utility app that repeats swipe gestures for you on Android. Inside apps you choose, it performs a swipe gesture when the conditions you configured are met. This policy explains what Swpie touches, why it needs certain system permissions, and how you stay in control.</p>
+
+  <h2>2. We do not collect personal data</h2>
+  <p>Swpie has no accounts and no sign-up. We do <strong>not</strong> collect, store, transmit or sell:</p>
+  <ul>
+    <li>Names, email addresses, phone numbers or account identifiers</li>
+    <li>Location, device identifiers (IMEI, Android ID, advertising ID)</li>
+    <li>Contacts, call logs, SMS, photos, microphone or camera content</li>
+    <li>Anything you type in other apps, including passwords or messages</li>
+    <li>Analytics, crash reports or advertising data</li>
+  </ul>
+  <p>Swpie contains no advertising SDK, no analytics SDK and no third-party trackers.</p>
+
+  <h2>3. Why the permissions are needed</h2>
+  <p>All of the following exist for the single purpose of performing swipe gestures, and each one only runs after you enable it. You can revoke any of them in Android settings at any time.</p>
+
+  <div class="perm">
+    <div class="perm-name">Accessibility service <span class="perm-key">BIND_ACCESSIBILITY_SERVICE</span></div>
+    <ul>
+      <li><strong>Perform the action:</strong> dispatch the swipe gesture you recorded or selected.</li>
+      <li><strong>Check conditions locally:</strong> read the visible text on the current screen and the foreground app name to confirm the app and whether it matches your tab keywords or target text.</li>
+    </ul>
+    <p>That text is compared <strong>in memory on your device and immediately discarded</strong>. It is never logged, screenshotted, uploaded or shared. Swpie does not read password fields and does not retain any screen content.</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">Display over other apps <span class="perm-key">SYSTEM_ALERT_WINDOW</span></div>
+    <p>Used to show the draggable floating ball, the gesture recorder, and the invisible control window while the ball is hidden. The ball shows status colour only; it does not read or cover other apps' content.</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">Notifications <span class="perm-key">POST_NOTIFICATIONS</span></div>
+    <p>Shows the foreground-service notification so you can always see running/paused state and toggle or record from the shade.</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">Internet <span class="perm-key">INTERNET</span></div>
+    <p>Used only for Google Play Billing queries. Swpie itself sends no user data anywhere.</p>
+  </div>
+
+  <div class="perm">
+    <div class="perm-name">In-app purchases <span class="perm-key">com.android.vending.BILLING</span></div>
+    <p>Used to verify Pro subscriptions and one-time purchases.</p>
+  </div>
+
+  <h2>4. Where your settings live</h2>
+  <p>Everything you create — gesture paths, tab keywords, target text, app list, favourites presets, ball colour and size — is stored in <strong>Swpie's private storage on your device</strong> (Android SharedPreferences). It never leaves the device. Uninstalling Swpie or clearing app data deletes all of it permanently; we cannot recover it.</p>
+
+  <h2>5. Third parties</h2>
+  <p>The only third party involved is <strong>Google Play Billing</strong>. Purchases are processed by Google; we never see your card or payment details and only receive a Pro entitlement result. Google's handling of that transaction is covered by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Beyond this, Swpie shares data with no one.</p>
+
+  <h2>6. Children</h2>
+  <p>Swpie is not directed to children under 13, and we do not knowingly collect data from anyone (in fact we collect no data at all).</p>
+
+  <h2>7. Your controls</h2>
+  <ul>
+    <li>Disable Swpie's accessibility service or overlay permission in Android settings at any time.</li>
+    <li>Delete gestures, keywords and presets inside the app.</li>
+    <li>Uninstall to remove all local data.</li>
+    <li>Cancel subscriptions anytime in Google Play &gt; Subscriptions.</li>
+  </ul>
+
+  <h2>8. Changes</h2>
+  <p>If features or legal requirements change we may update this policy and the "Last updated" date above. Material changes to data handling will be noted in the app's release notes.</p>
+
+  <h2>9. Contact</h2>
+  <p>Questions about this policy: <span class="todo">add your contact email</span></p>
+
+  <h2>Appendix: answers for the Play Data safety form</h2>
+  <table>
+    <tr><th>Question</th><td><span>Suggested answer</span></td></tr>
+    <tr><th>Collects or shares user data</th><td><span>No</span></td></tr>
+    <tr><th>Data encrypted in transit</th><td><span>Not applicable (no user data transmitted)</span></td></tr>
+    <tr><th>Data deletion request</th><td><span>Not applicable (data stays on device)</span></td></tr>
+    <tr><th>Contains ads</th><td><span>No</span></td></tr>
+    <tr><th>In-app purchases</th><td><span>Yes (Pro subscription / one-time unlock)</span></td></tr>
+    <tr><th>Target audience</th><td><span>General users 13+</span></td></tr>
+  </table>
+</div>
+
+</main>
+
+<footer>
+  <div id="footZh">© 2026 Swpie。本頁可任意託管，無須外部資源即可開啟。</div>
+  <div id="footEn" class="hidden">© 2026 Swpie. This page is self-contained and can be hosted anywhere.</div>
+</footer>
+
+<script>
+  var btnZh = document.getElementById('btnZh');
+  var btnEn = document.getElementById('btnEn');
+  var zh = document.getElementById('zh');
+  var en = document.getElementById('en');
+  var barSub = document.getElementById('barSub');
+  var footZh = document.getElementById('footZh');
+  var footEn = document.getElementById('footEn');
+
+  function setLang(lang){
+    var isZh = lang === 'zh';
+    zh.classList.toggle('hidden', !isZh);
+    en.classList.toggle('hidden', isZh);
+    footZh.classList.toggle('hidden', !isZh);
+    footEn.classList.toggle('hidden', isZh);
+    btnZh.classList.toggle('active', isZh);
+    btnEn.classList.toggle('active', !isZh);
+    barSub.textContent = isZh ? '自動滑動手勢助手' : 'Auto-swipe gesture assistant';
+    document.documentElement.lang = isZh ? 'zh-Hant' : 'en';
+    try { localStorage.setItem('swpie_pp_lang', lang); } catch (e) {}
+    window.scrollTo({top:0, behavior:'auto'});
+  }
+
+  btnZh.addEventListener('click', function(){ setLang('zh'); });
+  btnEn.addEventListener('click', function(){ setLang('en'); });
+
+  try {
+    var saved = localStorage.getItem('swpie_pp_lang');
+    if (saved === 'en') { setLang('en'); }
+  } catch (e) {}
+</script>
+</body>
+</html>
